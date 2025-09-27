@@ -71,6 +71,9 @@ main {
     gap: 3.75rem;
     align-items: center;
     justify-content: center;
+    min-height: 100vh;
+    padding-top: 3.75rem;
+    padding-bottom: 3.75rem;
 }
 
 header {
@@ -105,4 +108,60 @@ header p {
     line-height: 1.4; /* 140% */
     letter-spacing: 0.00625rem; /* 0.25px */
     text-align: center;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    width: 314px;
+}
+
+article {
+    box-shadow: 0 12px 20px 0 rgba(0, 0, 0, 0.1);
+    padding: var(--spacing-lg);
+    border-radius: 0.5rem;
+    background-color: var(--color-white);
+    border-top-style: solid;
+    border-top-width: 0.25rem;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+article h3 {
+    font-weight: 600;
+    font-size: 1.25rem; /* 20px */
+    line-height: 1.35; /* 135% */
+    letter-spacing: 0;
+}
+
+article p {
+    font-weight: 400;
+    font-size: 0.8125rem; /* 13px */
+    line-height: 1.6; /* 160% */
+    letter-spacing: 0;
+    margin-bottom: var(--spacing-lg);
+}
+
+article img {
+    width: 4rem;
+    height: 4rem;
+    align-self: end;
+}
+
+.supervisor {
+    border-top-color: var(--color-cyan);
+}
+
+.team-builder {
+    border-top-color: var(--color-red);
+}
+
+.karma {
+    border-top-color: var(--color-orange);
+}
+
+.calculator {
+    border-top-color: var(--color-blue);
 }
