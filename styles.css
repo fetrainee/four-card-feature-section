@@ -16,6 +16,12 @@
     --spacing-xl: 2.5rem; /* 40px */
 }
 
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
 /* Typography Presets */
 .text-preset-1 {
     font-family: 'Poppins', sans-serif;
