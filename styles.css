@@ -42,13 +42,13 @@ header {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    width: 316px;
+    width: 19.75rem; /* 316px */
 }
 
 header h1 {
     color: var(--color-grey-500);
     font-weight: 200;
-    font-size: 24px;
+    font-size: 1.5rem; /* 24px */
     line-height: 1.4; /* 140% */
     letter-spacing: 0.015625rem; /* 0.25px */
 }
@@ -56,7 +56,7 @@ header h1 {
 header h2 {
     color: var(--color-grey-500);
     margin-bottom: var(--spacing-sm);
-    font-size: 24px;
+    font-size: 1.5rem; /* 24px */
     font-weight: 600;
     line-height: 1.4; /* 140% */
     letter-spacing: 0.015625rem; /* 0.25px */
@@ -64,7 +64,7 @@ header h2 {
 
 header p {
     color: var(--color-grey-500);
-    font-size: 15px;
+    font-size: 0.9375rem; /* 15px */
     font-weight: 400;
     line-height: 1.4; /* 140% */
     letter-spacing: 0.00625rem; /* 0.25px */
@@ -83,14 +83,14 @@ section {
 }
 
 article {
-    box-shadow: 0 12px 20px 0 rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0.75rem 1.25rem 0 rgba(0, 0, 0, 0.1); /* 0 12px 20px 0 */
     padding: var(--spacing-lg);
     border-radius: 0.5rem;
     background-color: var(--color-white);
     border-top-style: solid;
     border-top-width: 0.25rem;
-    height: 250px;
-    width: 314px;
+    height: 15.625rem; /* 250px */
+    width: 19.625rem; /* 314px */
     display: flex;
     flex-direction: column;
 }
@@ -143,7 +143,7 @@ article img {
     }
 
     header {
-        width: 540px;
+        width: 33.75rem; /* 540px */
         font-size: 2.25rem; /* 36px */
     }
 
