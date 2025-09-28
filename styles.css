@@ -35,11 +35,6 @@ main {
     min-height: 100vh;
     padding-top: 3.75rem;
     padding-bottom: 3.75rem;
-
-    @media (min-width: 768px) {
-        padding-top: 4.625rem;
-        padding-bottom: 4.625rem;
-    }
 }
 
 header {
@@ -48,10 +43,6 @@ header {
     align-items: center;
     justify-content: center;
     width: 316px;
-
-    @media (min-width: 768px) {
-        width: 540px;
-    }
 }
 
 header h1 {
@@ -82,7 +73,13 @@ header p {
 
 section {
     display: grid;
-    grid-gap: var(--spacing-lg);
+    gap: var(--spacing-lg);
+    grid-template-areas:
+          "team-builder"
+          "supervisor"
+          "karma"
+          "calculator";
+    column-gap: var(--spacing-lg);
 }
 
 article {
@@ -121,16 +118,43 @@ article img {
 
 .supervisor {
     border-top-color: var(--color-cyan);
+    grid-area: supervisor;
 }
 
 .team-builder {
     border-top-color: var(--color-red);
+    grid-area: team-builder;
 }
 
 .karma {
     border-top-color: var(--color-orange);
+    grid-area: karma;
 }
 
 .calculator {
     border-top-color: var(--color-blue);
+    grid-area: calculator;
+}
+
+@media (min-width: 768px) {
+    main {
+        padding-top: 4.625rem;
+        padding-bottom: 4.625rem;
+    }
+
+    header {
+        width: 540px;
+        font-size: 2.25rem; /* 36px */
+    }
+
+    header p {
+        font-size: 0.9375rem; /* 15pz */
+    }
+
+    section {
+        grid-template-areas:
+          ". team-builder team-builder ."
+          "supervisor supervisor karma karma"
+          ". calculator calculator .";
+    }
 }
