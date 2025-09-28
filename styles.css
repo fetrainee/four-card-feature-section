@@ -147,14 +147,20 @@ article img {
         font-size: 2.25rem; /* 36px */
     }
 
-    header p {
-        font-size: 0.9375rem; /* 15pz */
-    }
-
     section {
         grid-template-areas:
           ". team-builder team-builder ."
           "supervisor supervisor karma karma"
           ". calculator calculator .";
+    }
+}
+
+@media (min-width: 1440px) {
+    section {
+        grid-template-areas:
+          ". team-builder ."
+            "supervisor team-builder calculator"
+            "supervisor karma calculator"
+            ". karma .";
     }
 }
